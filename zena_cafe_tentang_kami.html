@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - Zena Cafe</title>
+    <!-- Tailwind CSS untuk Styling Modern -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        coffee: {
+                            50: '#fdfaf7',
+                            100: '#f7f0e8',
+                            200: '#eddccb',
+                            600: '#8c6239', 
+                            700: '#6f4e2f',
+                            950: '#2b1e14',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-coffee-50 font-sans text-gray-800 antialiased min-h-screen flex flex-col justify-between">
+
+    <!-- Navbar Minimalis -->
+    <header class="w-full bg-white/80 backdrop-blur-md border-b border-coffee-100 fixed top-0 left-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <span class="font-serif text-3xl font-bold text-coffee-950 tracking-widest transition duration-300 group-hover:text-coffee-600">ZENA</span>
+            </a>
+            <a href="index.html" class="inline-flex items-center gap-2 text-sm font-semibold text-coffee-700 hover:text-coffee-950 transition duration-200">
+                <i class="fa-solid fa-arrow-left-long"></i> Kembali ke Beranda
+            </a>
+        </div>
+    </header>
+
+    <!-- Konten Utama (Tentang Kami) -->
+    <main class="max-w-7xl mx-auto px-6 sm:px-8 pt-32 pb-20 w-full flex-grow flex items-center">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center w-full">
+            
+            <!-- Sisi Kiri: Poster Gambar 17.jpg (Coffee & Productivity) -->
+            <div class="lg:col-span-6 flex justify-center w-full">
+                <div class="relative w-full max-w-lg aspect-[3/4] rounded-3xl overflow-hidden shadow-[0_20px_50px_rgba(140,98,57,0.15)] border-[10px] border-white group">
+                    <!-- Menggunakan file gambar lokal 17.jpg -->
+                    <img src="17.jpg" alt="Coffee & Productivity Zena Cafe" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" onerror="this.src='https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&q=80&w=800';">
+                    <!-- Overlay Efek Estetik -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-coffee-950/40 via-transparent to-transparent"></div>
+                </div>
+            </div>
+
+            <!-- Sisi Kanan: Narasi & Kisah Hangat Zena Cafe -->
+            <div class="lg:col-span-6 space-y-8">
+                <div class="space-y-3">
+                    <span class="text-coffee-600 text-xs font-bold tracking-widest uppercase inline-block bg-coffee-100 px-3.5 py-1.5 rounded-full">Our Story & Philosophy</span>
+                    <h1 class="font-serif text-4xl sm:text-5xl font-bold text-coffee-950 leading-tight">Rumah Kedua di Tengah Kesibukan Kota</h1>
+                </div>
+
+                <div class="space-y-6 text-gray-600 text-base sm:text-lg leading-relaxed font-light">
+                    <p class="font-medium text-coffee-950 font-serif italic text-xl border-l-4 border-coffee-600 pl-4 py-1">
+                        "Di Zena Cafe, kami percaya bahwa momen terbaik selalu dimulai dari obrolan hangat dan secangkir kopi yang dibuat dengan hati."
+                    </p>
+                    <p>
+                        Berawal dari keinginan untuk menciptakan <span class="font-semibold text-coffee-950">"rumah kedua"</span> bagi semua orang, Zena Cafe hadir sebagai ruang kolaborasi, tempat bertukar cerita, atau sekadar sudut tenang untuk melepas penat di tengah kesibukan.
+                    </p>
+                    <p>
+                        Kami menyajikan kopi pilihan, hidangan yang memanjakan lidah, dan suasana yang nyaman untuk menemani setiap produktivitas maupun waktu santai Anda. Di sini, Anda bukan sekadar pelanggan, melainkan bagian dari cerita kami.
+                    </p>
+                    <p class="font-semibold text-coffee-700 font-serif text-lg">
+                        Mari mampir, dan temukan kenyamananmu di Zena Cafe.
+                    </p>
+                </div>
+
+                <!-- Detail Kontak & Alamat Cepat -->
+                <div class="pt-6 border-t border-coffee-200 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="flex items-start gap-3.5">
+                        <div class="w-10 h-10 rounded-full bg-coffee-100 flex items-center justify-center text-coffee-700 shrink-0">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-gray-400 tracking-wider">Lokasi Kami</h4>
+                            <p class="text-sm font-semibold text-coffee-950 mt-0.5">Jl. Zena Cafe No. 19, Surabaya</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3.5">
+                        <div class="w-10 h-10 rounded-full bg-coffee-100 flex items-center justify-center text-coffee-700 shrink-0">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold uppercase text-gray-400 tracking-wider">Hubungi Kami</h4>
+                            <p class="text-sm font-semibold text-coffee-950 mt-0.5">+62 813-3490-2501</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer Estetik -->
+    <footer class="bg-coffee-950 text-white py-12 border-t border-coffee-900 w-full">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="text-center md:text-left space-y-2">
+                <span class="font-serif text-2xl font-bold tracking-widest text-coffee-100">ZENA</span>
+                <p class="text-xs text-gray-400">Menghadirkan kehangatan di setiap seduhan kopi pilihan Anda.</p>
+            </div>
+            <div class="flex gap-4">
+                <a href="https://instagram.com" target="_blank" class="w-10 h-10 rounded-full bg-white/5 hover:bg-coffee-600 transition duration-300 flex items-center justify-center text-sm"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://wa.me/6281334902501" target="_blank" class="w-10 h-10 rounded-full bg-white/5 hover:bg-coffee-600 transition duration-300 flex items-center justify-center text-sm"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            <p class="text-xs text-gray-500 text-center md:text-right">&copy; 2026 Zena Coffee Surabaya. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
